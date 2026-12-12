@@ -1,0 +1,11 @@
+# cluster-specific scripts and job outputs (kept local only)
+/logs/
+/runs/
+/slurm/
+/run_all.sh
+
+# 3 GB, over GitHub's 100 MB file limit
+/data/train.parquet
+
+__pycache__/
+*.pyc
