@@ -3,6 +3,7 @@
 /runs/
 /slurm/
 /run_all.sh
+/report/
 
 # 3 GB, over GitHub's 100 MB file limit
 /data/train.parquet
